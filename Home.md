@@ -15,4 +15,4 @@
 ***
 # OSN GitHub
 ## Coding Together at Scale:GitHub as a Collaborative Social Network   
-分析github 18个月发生的事件。
+分析github 18个月发生的事件。使用了github上18个时间流，构建了5个图分别是：关注流产生的followers graph，Collaborators graph，协作者图在用户图上的投影，用户分配给仓库的星图，push事件产生的贡献者图。
