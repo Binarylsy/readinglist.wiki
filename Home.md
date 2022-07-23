@@ -2,15 +2,17 @@
 ***
 
 # Mobile Applications
-## Robert LiKamWa, Yunxin Liu, Nicholas D. Lane, Lin Zhong. MoodScope: Building a Mood Sensor from Smartphone Usage Patterns. Proc. of ACM MobiSys, 2013.
+## Robert LiKamWa, Yunxin Liu, Nicholas D. Lane, Lin Zhong. MoodScope: Building a Mood Sensor from Smartphone Usage Patterns. Proc. of ACM MobiSys, 2013.     
    文章设计了一款Moodscope手机应用，提取了12个特征，包括用户使用应用程序的类别、使用某类应用程序时长、时间序列特征（ two most recent pleasure-activeness pairs of previous mood averages）。以日常情绪平均值为标签，使用记录为特征表，对每个数据应用回归算法情绪维度来选择模型。Sequential Forward Selection选择特征。用pleasure和activeness来量化了8种情绪（x,y坐标直观）。
 
 ***
 
 # MC Smart Cities
-## Yi-Liang Zhao, Liqiang Nie, Xiangyu Wang, and Tat-Seng Chua. Personalized Recommendations of Locally Interesting Venues to Tourists via Cross-Region Community Matching. ACM Trans. Intell. Syst. Technol. 2014, 5(3):Article 50.
+## Yi-Liang Zhao, Liqiang Nie, Xiangyu Wang, and Tat-Seng Chua. Personalized Recommendations of Locally Interesting Venues to Tourists via Cross-Region Community Matching. ACM Trans. Intell. Syst. Technol. 2014, 5(3):Article 50.   
    利用来自 LBSN 的丰富用户生成的位置内容，为游客提供个性化的位置推荐。当地有趣的场所确定为当地人经常光顾但对大多数外国人来说却很模糊的场所。了解集体本地用户行为，然后通过跨区域社区匹配，从向游客提供场地推荐。提出了贝叶斯概率张量分解和社交和位置正则化（BPTFSLR）的新框架**用户的访问行为、社交关系和场地相似性**放在了同一个框架里。首先使用自适应亲和传播挖掘每个地理区域中的本地兴趣社区。然后，根据社区成员的聚合行为，使用全局属性（例如场地类别和访问时间）来代表每个本地社区。最后，将不同地理区域的社区关联起来，为游客生成当地有趣场所的个性化推荐。（**针对游客到一个陌生地点推荐有趣小众地点**)    
   `那当地小众有趣的地点是怎么挑选出来的呢？`
 
 ***
 # OSN GitHub
+## Coding Together at Scale:GitHub as a Collaborative Social Network   
+分析github 8个月的数据。
