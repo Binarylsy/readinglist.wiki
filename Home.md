@@ -15,4 +15,4 @@
 ***
 # OSN GitHub
 ## Coding Together at Scale:GitHub as a Collaborative Social Network   
-分析github 8个月的数据。
+分析github 18个月发生的事件。
