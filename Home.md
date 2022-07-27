@@ -16,3 +16,5 @@
 # OSN GitHub
 ## Coding Together at Scale:GitHub as a Collaborative Social Network   
 分析github 18个月发生的事件。使用了github上18个时间流，构建了5个图分别是：关注流产生的followers graph，Collaborators graph，协作者图在用户图上的投影，用户分配给仓库的星图，push事件产生的贡献者图。github不同于别的社交网络（Twitter）具有低互惠性（互关）因为用于开发人员，不相关的消息通知很具有干扰性，所以关注某个人的成本很高。
+## Quality and Productivity Outcomes Relating to Continuous Integration in GitHub
+分析了github中使用CI（Continuous Integration）的项目。研究了这两个问题：CI如何影响团队的生产力？CI对软件质量有什么影响？。通过控制影响生产力和质量的几个已知因素，辨别CI本身的影响。文中专门考虑了CI的整体质量和生产力影响。dataset：Travis-CI 的pull request大于200的项目。对data分为两个方面的指标收集：Productivity Data和Quality Data（BUG相关）。使用了多元线性回归做预测。
