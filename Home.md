@@ -19,4 +19,4 @@
 ## Quality and Productivity Outcomes Relating to Continuous Integration in GitHub
 分析了github中使用CI（Continuous Integration）的项目。研究了这两个问题：CI如何影响团队的生产力？CI对软件质量有什么影响？。通过控制影响生产力和质量的几个已知因素，辨别CI本身的影响。文中专门考虑了CI的整体质量和生产力影响。dataset：Travis-CI 的pull request大于200的项目。对data分为两个方面的指标收集：Productivity Data和Quality Data（BUG相关）。使用了多元线性回归做预测。
 ## Georgios Gousios, Margaret-Anne Storey, Alberto Bacchelli. Work Practices and Challenges in Pull-Based Development: The Contributor’s Perspective. Proc. of ICSE, 2016.
-目标是了解如何在社交编码网站的背景下使用基于拉的开发模型为OSS(open source software)项目做出贡献.survey:（1）人口统计信息和（2）4 个开放式问题、4 个带有可选开放式回答的李克特量表问题和 11 个多项选择题（5 个带有可选字段）。使用GHTorent Dataset（https://github.com/gousiosg/github-mirror）.
+目标是了解如何在社交编码网站的背景下使用基于拉的开发模型为OSS(open source software)项目做出贡献.survey:（1）人口统计信息和（2）4 个开放式问题、4 个带有可选开放式回答的李克特量表问题和 11 个多项选择题（5 个带有可选字段）。使用GHTorent Dataset（https://github.com/gousiosg/github-mirror）。拉取请求贡献者的工作实践以及他们面临的挑战等。
