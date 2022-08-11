@@ -24,3 +24,5 @@
 文章通过调查86个大型开源软件项目的提交活动的时间戳，对软件工程师的工作时间进行了第一次大规模研究。使用了Mozilla、 Apache、local company projects三个项目。分析了项目的昼夜节律。
 ## User influence analysis for Github developer social networks
 对Github用户社交互动的数据进行分析，分析数据以了解用户对平台的社交影响。提出了一种基于 Follow-Star-Fork-Activity 的方法来衡量 Github 开发者社交网络中的用户影响力：包括流行度、中心度、内容价值、贡献度和活跃度。 最后，我们分析了不同用户影响力度量的相关性，并使用 Borda Count 对用户影响力进行了全面量化并验证了结果。github用户数据集、过滤、UserRank, HITS, H-index, Spearman rank correlation algorithm, and Borda Count method计算用户影响力。未来开发一个自动化工具收集数据分析数据识别有影响用户帮助决策。
+## Investigating the Effects of Gender Bias on GitHub
+数据集：GHTorrent data.
