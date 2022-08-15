@@ -28,3 +28,5 @@
 数据集：GHTorrent data.提出五个关于女性在github相关方面的假设，来一一实验验证。
 ## A First Look at Good First Issues on GitHub
 开源项目加入新人是很常见的。文章通过分析来自816个热门GitHub项目的9368个GFI（good first issue 用来标记新人的问题），并对新人和项目成员进行电子邮件调查.一些新人确实通过GFI加入项目，但几乎一半的GFI没有解决新人的问题。有GFI和没有相等数量的项目从resolution process和effect两方面进行了分析。
+## paper2repo: GitHub Repository Recommendation for Academic Papers
+跨平台推荐系统，Microsoft Academic中的学术论文推荐相关的github repo
