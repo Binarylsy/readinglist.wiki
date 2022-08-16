@@ -32,3 +32,5 @@
 跨平台推荐系统，Microsoft Academic中的学术论文推荐相关的github repo
 ## Continuous integration in a social-coding world: Empirical evidence from GITHUB 2014 IEEE International Conference on Software Maintenance and Evolution
 文章主要研究了GITHUB开发人员如何使用持续集成，以及贡献类型（直接与间接）和不同的项目特征（例如，主要编程语言或项目年龄）是否与自动构建的成功相关联。文章用了GHTORRENT数据集和TRAVIS-CI API。对于子数据集（数据集中用了TRAVIS-CI的）文章用χ2检验用于编程语言、项目年龄、项目贡献者数量对项目是否成功构建的判断。**文章没有使用机器学习的算法对项目成功构建进行预测。**
+## TravisTorrent: Synthesizing Travis CI and GitHub     2017 IEEE/ACM 14th International Conference on Mining Software Repositories (MSR)
+文章构建了 TravisTorrent、travistorrent.testroots.org，基于 Travis CI 和 GHTorrent数据集。TravisPoker:一个轻量级应用程序，用于收集数据；找出 GitHub 上哪些项目以及有多少项目使用了 TRAVIS CI；GITHUB 项目名称作为输入。TravisHarvester:汇总输入项目 TRAVIS CI构建历史的详细信息。它将 GITHUB 项目名称作为输入，并在 CSV 文件中收集项目历史中每个构建的一般统计信息；输出是日志。
