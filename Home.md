@@ -31,3 +31,4 @@
 ## paper2repo: GitHub Repository Recommendation for Academic Papers
 跨平台推荐系统，Microsoft Academic中的学术论文推荐相关的github repo
 ## Continuous integration in a social-coding world: Empirical evidence from GITHUB 2014 IEEE International Conference on Software Maintenance and Evolution
+文章主要研究了GITHUB开发人员如何使用持续集成，以及贡献类型（直接与间接）和不同的项目特征（例如，主要编程语言或项目年龄）是否与自动构建的成功相关联。文章用了GHTORRENT数据集和TRAVIS-CI API。对于子数据集（数据集中用了TRAVIS-CI的）文章用χ2检验用于编程语言、项目年龄、项目贡献者数量对项目是否成功构建的判断。**文章没有使用机器学习的算法对项目成功构建进行预测。**
