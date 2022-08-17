@@ -34,3 +34,5 @@
 文章主要研究了GITHUB开发人员如何使用持续集成，以及贡献类型（直接与间接）和不同的项目特征（例如，主要编程语言或项目年龄）是否与自动构建的成功相关联。文章用了GHTORRENT数据集和TRAVIS-CI API。对于子数据集（数据集中用了TRAVIS-CI的）文章用χ2检验用于编程语言、项目年龄、项目贡献者数量对项目是否成功构建的判断。**文章没有使用机器学习的算法对项目成功构建进行预测。**
 ## TravisTorrent: Synthesizing Travis CI and GitHub     2017 IEEE/ACM 14th International Conference on Mining Software Repositories (MSR)
 文章构建了 TravisTorrent、travistorrent.testroots.org，基于 Travis CI 和 GHTorrent数据集。TravisPoker:一个轻量级应用程序，用于收集数据；找出 GitHub 上哪些项目以及有多少项目使用了 TRAVIS CI；GITHUB 项目名称作为输入。TravisHarvester:汇总输入项目 TRAVIS CI构建历史的详细信息。它将 GITHUB 项目名称作为输入，并在 CSV 文件中收集项目历史中每个构建的一般统计信息；输出是日志。
+## Golzadeh M, Decan A, Mens T. On the rise and fall of CI services in GitHub[C]//2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER). IEEE, 2022: 662-672.
+定量研究了七个流行的CI（Travis GHA CircleCI AppVeyor Azure GitLabCI Jenkins）的演变，Travis CI使用量显著下降，可能是由于策略更改和迁移到了GitHub Actions。2019 年 11 月公开发布了Github Actions（GHA）。数据集收集通过可重用软件包的注册表来找到大型的项目（那研究的语言主要是集中在JS吗？改进的话可以看一下不同语言的），然后过滤留下在github有repo的，再进行一些过滤，最终留下的克隆下来。分析了不同CI工具的占比数量等趋势，还研究了同一个repo使用CI工具的migration。最后用RDD（Regression Discontinuity Design）模型分析了GHA出现这个事件对别的CI工具的影响。
