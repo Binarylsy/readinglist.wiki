@@ -37,4 +37,4 @@
 ## Golzadeh M, Decan A, Mens T. On the rise and fall of CI services in GitHub[C]//2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER). IEEE, 2022: 662-672.
 定量研究了七个流行的CI（Travis GHA CircleCI AppVeyor Azure GitLabCI Jenkins）的演变，Travis CI使用量显著下降，可能是由于策略更改和迁移到了GitHub Actions。2019 年 11 月公开发布了Github Actions（GHA）。数据集收集通过可重用软件包的注册表来找到大型的项目（那研究的语言主要是集中在JS吗？改进的话可以看一下不同语言的），然后过滤留下在github有repo的，再进行一些过滤，最终留下的克隆下来。分析了不同CI工具的占比数量等趋势，还研究了同一个repo使用CI工具的migration。最后用RDD（Regression Discontinuity Design）模型分析了GHA出现这个事件对别的CI工具的影响。
 ## Valenzuela-Toledo P, Bergel A. Evolution of GitHub Action Workflows[C]//2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER). IEEE, 2022: 123-127.
-
+文章用了10个repo，GA（github action）工作流的 222 个提交。文章分了三类分别是：（i）文件修改 (ii) 执行配置 (iii) 工作流构建并对每个进行了二级分类。用了开放式卡片分类方法（有助于从数据中推导出分类）。文章的dataset很小定量分析了一下但都属于统计学范畴比较简单，但是文章提供了一个GA工作流的分类方式可以参考。**文章主要是针对yaml文件的修改**
