@@ -40,3 +40,5 @@
 文章用了10个repo，GA（github action）工作流的 222 个提交。文章分了三类分别是：（i）文件修改 (ii) 执行配置 (iii) 工作流构建并对每个进行了二级分类。用了开放式卡片分类方法（有助于从数据中推导出分类）。文章的dataset很小定量分析了一下但都属于统计学范畴比较简单，但是文章提供了一个GA工作流的分类方式可以参考。**文章主要是针对yaml文件的修改**
 ## Decan A, Mens T, Mazrae P R, et al. On the Use of GitHub Actions in Software Development Repositories[J]. ICSME 2022.
 文章定量GHA生态系统，定量分析了工作流程。分析了repo中用了GHA中的workflow分别有语言方面、以及workflow中的10个events（pull、pr、issuse等）。大多数repo都会用GHA定义两个及以上的workflow，workflow中最常用的event是push和pr。从job层面分析了yaml文件，以及job的下一层的step。
+## Junxiao Han, Shuiguang Deng, Xin Xia, Dongjing Wang and Jianwei Yin. Characterization and Prediction of Popular Projects on GitHub. Proc. of IEEE COMPSAC, 2019. 
+识别GitHub上的热门项目可以帮助开发人员选择合适的项目来关注或贡献，并为构建热门项目提供指导。首先确定冷门热门项目的阈值（star数），从 GitHub 和 Stack Overflow 中提取 35 个特征，分为三个维度：项目、进化和项目所有者。基于这些特性构建了一个随机森林分类器来识别流行的 GitHub 项目。实现了 0.76 的平均 AUC。
