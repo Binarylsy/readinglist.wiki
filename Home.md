@@ -44,3 +44,5 @@
 识别GitHub上的热门项目可以帮助开发人员选择合适的项目来关注或贡献，并为构建热门项目提供指导。首先确定冷门热门项目的阈值（star数），从 GitHub 和 Stack Overflow 中提取 35 个特征，分为三个维度：项目、进化和项目所有者。基于这些特性构建了一个随机森林分类器来识别流行的 GitHub 项目。实现了 0.76 的平均 AUC。
 ## Yu Zhang, Frank F. Xu, Sha Li, Yu Meng, Xuan Wang, Qi Li, Jiawei Han. HiGitClass: Keyword-Driven Hierarchical Classification of GitHub Repositories. Proc. of IEEE ICDM, 2019. targets the automatic repository classification problem as keyword-driven hierarchical classification
 在 GitHub 上基于主题的搜索仍不理想，因为大多数 GitHub repo没有任何标签阻碍了基于主题的搜索。文章用关键字驱动的层次分类动解决存储库分类问题（有监督分类）。
+## Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github
+长期贡献者 (LTC) 的持续贡献是支持开源软件 (OSS) 的关键因素项目要成功和生存，研究有助于开源项目留住新人。GITHUB因为它有大量的 OSS 项目和数百万的贡献者，这使得研究从新手到 LTC 的过渡成为可能。如果ta在项目中的第一次和最后一次提交之间的时间间隔大于某个时间 T，我们将开发人员确定为项目的 LTC。在实验中，我们对时间间隔使用三种不同的设置：1、2 和 3 年。开发人员在GitHub上的活动提取了五个维度的特征，开发人员配置文件、repo配置文件, 开发人员每个月的活动、repo每个月活动、协作者网络。然后用了几个分类器。
