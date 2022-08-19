@@ -39,4 +39,4 @@
 ## Valenzuela-Toledo P, Bergel A. Evolution of GitHub Action Workflows[C]//2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER). IEEE, 2022: 123-127.
 文章用了10个repo，GA（github action）工作流的 222 个提交。文章分了三类分别是：（i）文件修改 (ii) 执行配置 (iii) 工作流构建并对每个进行了二级分类。用了开放式卡片分类方法（有助于从数据中推导出分类）。文章的dataset很小定量分析了一下但都属于统计学范畴比较简单，但是文章提供了一个GA工作流的分类方式可以参考。**文章主要是针对yaml文件的修改**
 ## Decan A, Mens T, Mazrae P R, et al. On the Use of GitHub Actions in Software Development Repositories[J]. ICSME 2022.
-分析了GHA中的workflow。分别有语言、action
+文章定量GHA生态系统，定量分析了工作流程。分析了repo中用了GHA中的workflow分别有语言方面、以及workflow中的10个events（pull、pr、issuse等）。大多数repo都会用GHA定义两个及以上的workflow，workflow中最常用的event是push和pr。从job层面分析了yaml文件，以及job的下一层的step。
