@@ -42,3 +42,5 @@
 文章定量GHA生态系统，定量分析了工作流程。分析了repo中用了GHA中的workflow分别有语言方面、以及workflow中的10个events（pull、pr、issuse等）。大多数repo都会用GHA定义两个及以上的workflow，workflow中最常用的event是push和pr。从job层面分析了yaml文件，以及job的下一层的step。
 ## Junxiao Han, Shuiguang Deng, Xin Xia, Dongjing Wang and Jianwei Yin. Characterization and Prediction of Popular Projects on GitHub. Proc. of IEEE COMPSAC, 2019. 
 识别GitHub上的热门项目可以帮助开发人员选择合适的项目来关注或贡献，并为构建热门项目提供指导。首先确定冷门热门项目的阈值（star数），从 GitHub 和 Stack Overflow 中提取 35 个特征，分为三个维度：项目、进化和项目所有者。基于这些特性构建了一个随机森林分类器来识别流行的 GitHub 项目。实现了 0.76 的平均 AUC。
+## Yu Zhang, Frank F. Xu, Sha Li, Yu Meng, Xuan Wang, Qi Li, Jiawei Han. HiGitClass: Keyword-Driven Hierarchical Classification of GitHub Repositories. Proc. of IEEE ICDM, 2019. targets the automatic repository classification problem as keyword-driven hierarchical classification
+在 GitHub 上基于主题的搜索仍不理想，因为大多数 GitHub repo没有任何标签阻碍了基于主题的搜索。文章用关键字驱动的层次分类动解决存储库分类问题（有监督分类）。
