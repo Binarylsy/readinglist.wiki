@@ -14,21 +14,22 @@
 
 ***
 # OSN GitHub
-## Coding Together at Scale:GitHub as a Collaborative Social Network   
+## Antonio Lima, Luca Rossi, Mirco Musolesi. Coding Together at Scale: GitHub as a Collaborative Social Network. Proc. of ICWSM 2014.
 分析github 18个月发生的事件。使用了github上18个时间流，构建了5个图分别是：关注流产生的followers graph，Collaborators graph，协作者图在用户图上的投影，用户分配给仓库的星图，push事件产生的贡献者图。github不同于别的社交网络（Twitter）具有低互惠性（互关）因为用于开发人员，不相关的消息通知很具有干扰性，所以关注某个人的成本很高。
 ## Quality and Productivity Outcomes Relating to Continuous Integration in GitHub
 分析了github中使用CI（Continuous Integration）的项目。研究了这两个问题：CI如何影响团队的生产力？CI对软件质量有什么影响？。通过控制影响生产力和质量的几个已知因素，辨别CI本身的影响。文中专门考虑了CI的整体质量和生产力影响。dataset：Travis-CI 的pull request大于200的项目。对data分为两个方面的指标收集：Productivity Data和Quality Data（BUG相关）。使用了多元线性回归做预测。
 ## Georgios Gousios, Margaret-Anne Storey, Alberto Bacchelli. Work Practices and Challenges in Pull-Based Development: The Contributor’s Perspective. Proc. of ICSE, 2016.
 目标是了解如何在社交编码网站的背景下使用基于拉的开发模型为OSS(open source software)项目做出贡献.survey:（1）人口统计信息和（2）4 个开放式问题、4 个带有可选开放式回答的李克特量表问题和 11 个多项选择题（5 个带有可选字段）。使用GHTorent Dataset（https://github.com/gousiosg/github-mirror）。拉取请求贡献者的工作实践以及他们面临的挑战等。
-## Do Programmers Work at Night or During the Weekend?
+## Maëlick Claes, Mika V. Mäntylä, Miikka Kuutila, Bram Adams. Do Programmers Work at Night or During the Weekend? Proc. of ICSE, 2018.
+the first large-scale study of software engineers' working hours by investigating the time stamps of commit activities of 86 large open source software projects 
 文章通过调查86个大型开源软件项目的提交活动的时间戳，对软件工程师的工作时间进行了第一次大规模研究。使用了Mozilla、 Apache、local company projects三个项目。分析了项目的昼夜节律。
-## User influence analysis for Github developer social networks
+## Hu Y, Wang S, Ren Y, et al. User influence analysis for github developer social networks.Proc. of Expert Systems with Applications, 2018.
 对Github用户社交互动的数据进行分析，分析数据以了解用户对平台的社交影响。提出了一种基于 Follow-Star-Fork-Activity 的方法来衡量 Github 开发者社交网络中的用户影响力：包括流行度、中心度、内容价值、贡献度和活跃度。 最后，我们分析了不同用户影响力度量的相关性，并使用 Borda Count 对用户影响力进行了全面量化并验证了结果。github用户数据集、过滤、UserRank, HITS, H-index, Spearman rank correlation algorithm, and Borda Count method计算用户影响力。未来开发一个自动化工具收集数据分析数据识别有影响用户帮助决策。
-## Investigating the Effects of Gender Bias on GitHub
+## Imtiaz N, Middleton J, Chakraborty J, et al. Investigating the effects of gender bias on GitHub.Proc. of IEEE/ACM 41st International Conference on Software Engineering (ICSE). IEEE, 2019.
 数据集：GHTorrent data.提出五个关于女性在github相关方面的假设，来一一实验验证。
-## A First Look at Good First Issues on GitHub
+## Tan X, Zhou M, Sun Z. A first look at good first issues on GitHub.Proc. of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering, 2020.
 开源项目加入新人是很常见的。文章通过分析来自816个热门GitHub项目的9368个GFI（good first issue 用来标记新人的问题），并对新人和项目成员进行电子邮件调查.一些新人确实通过GFI加入项目，但几乎一半的GFI没有解决新人的问题。有GFI和没有相等数量的项目从resolution process和effect两方面进行了分析。
-## paper2repo: GitHub Repository Recommendation for Academic Papers
+## Huajie Shao, Dachun Sun, Jiahao Wu, Zecheng Zhang, Aston Zhang, Shuochao Yao, Shengzhong Liu, Tianshi Wang, Chao Zhang, and Tarek Abdelzaher. Paper2repo: GitHub Repository Recommendation for Academic Papers. Proc. of WWW, 2020. 
 跨平台推荐系统，Microsoft Academic中的学术论文推荐相关的github repo
 ## Continuous integration in a social-coding world: Empirical evidence from GITHUB 2014 IEEE International Conference on Software Maintenance and Evolution
 文章主要研究了GITHUB开发人员如何使用持续集成，以及贡献类型（直接与间接）和不同的项目特征（例如，主要编程语言或项目年龄）是否与自动构建的成功相关联。文章用了GHTORRENT数据集和TRAVIS-CI API。对于子数据集（数据集中用了TRAVIS-CI的）文章用χ2检验用于编程语言、项目年龄、项目贡献者数量对项目是否成功构建的判断。**文章没有使用机器学习的算法对项目成功构建进行预测。**
@@ -42,7 +43,9 @@
 文章定量GHA生态系统，定量分析了工作流程。分析了repo中用了GHA中的workflow分别有语言方面、以及workflow中的10个events（pull、pr、issuse等）。大多数repo都会用GHA定义两个及以上的workflow，workflow中最常用的event是push和pr。从job层面分析了yaml文件，以及job的下一层的step。
 ## Junxiao Han, Shuiguang Deng, Xin Xia, Dongjing Wang and Jianwei Yin. Characterization and Prediction of Popular Projects on GitHub. Proc. of IEEE COMPSAC, 2019. 
 识别GitHub上的热门项目可以帮助开发人员选择合适的项目来关注或贡献，并为构建热门项目提供指导。首先确定冷门热门项目的阈值（star数），从 GitHub 和 Stack Overflow 中提取 35 个特征，分为三个维度：项目、进化和项目所有者。基于这些特性构建了一个随机森林分类器来识别流行的 GitHub 项目。实现了 0.76 的平均 AUC。
-## Yu Zhang, Frank F. Xu, Sha Li, Yu Meng, Xuan Wang, Qi Li, Jiawei Han. HiGitClass: Keyword-Driven Hierarchical Classification of GitHub Repositories. Proc. of IEEE ICDM, 2019. targets the automatic repository classification problem as keyword-driven hierarchical classification
+## Yu Zhang, Frank F. Xu, Sha Li, Yu Meng, Xuan Wang, Qi Li, Jiawei Han. HiGitClass: Keyword-Driven Hierarchical Classification of GitHub Repositories. Proc. of IEEE ICDM, 2019. 
+targets the automatic repository classification problem as keyword-driven hierarchical classification
 在 GitHub 上基于主题的搜索仍不理想，因为大多数 GitHub repo没有任何标签阻碍了基于主题的搜索。文章用关键字驱动的层次分类动解决存储库分类问题（有监督分类）。
-## Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github
+## Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. 
+effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github
 长期贡献者 (LTC) 的持续贡献是支持开源软件 (OSS) 的关键因素项目要成功和生存，研究有助于开源项目留住新人。GITHUB因为它有大量的 OSS 项目和数百万的贡献者，这使得研究从新手到 LTC 的过渡成为可能。如果ta在项目中的第一次和最后一次提交之间的时间间隔大于某个时间 T，我们将开发人员确定为项目的 LTC。在实验中，我们对时间间隔使用三种不同的设置：1、2 和 3 年。开发人员在GitHub上的活动提取了五个维度的特征，开发人员配置文件、repo配置文件, 开发人员每个月的活动、repo每个月活动、协作者网络。然后用了几个分类器。
