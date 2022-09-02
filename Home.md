@@ -54,3 +54,5 @@ effectively predict newcomers in OSS projects to be LTCs based on their activity
 定量研究了七个流行的CI（Travis GHA CircleCI AppVeyor Azure GitLabCI Jenkins）的演变，Travis CI使用量显著下降，可能是由于策略更改和迁移到了GitHub Actions。2019 年 11 月公开发布了Github Actions（GHA）。数据集收集通过可重用软件包的注册表来找到大型的项目（那研究的语言主要是集中在JS吗？改进的话可以看一下不同语言的），然后过滤留下在github有repo的，再进行一些过滤，最终留下的克隆下来。分析了不同CI工具的占比数量等趋势，还研究了同一个repo使用CI工具的migration。最后用RDD（Regression Discontinuity Design）模型分析了GHA出现这个事件对别的CI工具的影响。
 ## Vasilescu B, Yu Y, Wang H, et al. Quality and productivity outcomes relating to continuous integration in GitHub.Proce. of the 2015 10th joint meeting on foundations of software engineering. 2015.
 分析了github中使用CI（Continuous Integration）的项目。研究了这两个问题：CI如何影响团队的生产力？CI对软件质量有什么影响？。通过控制影响生产力和质量的几个已知因素，辨别CI本身的影响。文中专门考虑了CI的整体质量和生产力影响。dataset：Travis-CI 的pull request大于200的项目。对data分为两个方面的指标收集：Productivity Data和Quality Data（BUG相关）。使用了多元线性回归做预测。
+## Zampetti F, Bavota G, Canfora G, et al. A study on the interplay between pull request review and continuous integration builds.Proc.of IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER), 2019.
+文章讨论了拉取请求和CI之间的相互作用。
