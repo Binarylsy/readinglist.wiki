@@ -55,4 +55,4 @@ effectively predict newcomers in OSS projects to be LTCs based on their activity
 ## Vasilescu B, Yu Y, Wang H, et al. Quality and productivity outcomes relating to continuous integration in GitHub.Proce. of the 2015 10th joint meeting on foundations of software engineering. 2015.
 分析了github中使用CI（Continuous Integration）的项目。研究了这两个问题：CI如何影响团队的生产力？CI对软件质量有什么影响？。通过控制影响生产力和质量的几个已知因素，辨别CI本身的影响。文中专门考虑了CI的整体质量和生产力影响。dataset：Travis-CI 的pull request大于200的项目。对data分为两个方面的指标收集：Productivity Data和Quality Data（BUG相关）。使用了多元线性回归做预测。
 ## Zampetti F, Bavota G, Canfora G, et al. A study on the interplay between pull request review and continuous integration builds.Proc.of IEEE 26th International Conference on Software Analysis, Evolution and Reengineering (SANER), 2019.
-文章讨论了拉取请求和CI之间的相互作用。
+文章分析了托管在 GitHub 上并使用 Travis-CI 作为 CI 基础设施的 69 个开源项目的 PR 审查过程。第一步查看PR打开和关闭时build status。还查看了PR审查期间执行的构建的数量和状态。最后，确定CI build的相关因素对现有PR接受预测模型的贡献程度。虽然构建通过的PR被合并的概率比构建被破坏的情况略多。数据集获取及过滤：**根据star数从最受欢迎和最不受欢迎且使用了Travis-CI的repo，本地clone repo搜索.travis.yml文件的存在，用travis-CI API过滤掉没有执行任何build的repo**
