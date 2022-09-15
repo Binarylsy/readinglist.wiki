@@ -61,3 +61,5 @@ PR合并因素（14个）+build因素（4个）。过滤特征（层次聚类）
 
 ## Beller M, Gousios G, Zaidman A. Oops, my tests broke the build: An explorative analysis of travis ci with github[C]//2017 IEEE/ACM 14th International Conference on Mining Software Repositories (MSR). IEEE, 2017: 356-367.
 **构建日志、CI测试模式、静态动态语言**文章意义：对开发人员（特别是维护者和新手）。对于每个repo文章从 GHTORRENT 中提取了 5 个 GITHUB 特征：language 、watchers、external contributors、 pull requests、issues 、active years 以及 TravisPoker：输入repo名字 输出：构建次数。文章对repo使用Travis CIbuild次数进行了量化，分了三个等级没用过、<=50、>50。文章更深入的研究用了1359 Java and Ruby projects，下载了 2,640,825 build logs。文章发现大多数项目执行少量测试，而少数运行大量测试。接下俩主要研究了几个字段之间的关系，例如test对build的影响，environment对test结果的影响。**文章发现测试是CI的核心，与编译错误、依赖关系解析问题和其他静态检查相结合，失败的测试具有更高的影响。**。并没有抽象成图或者提取什么新的特征。
+## Prof. CI: Employing Continuous Integration Services and Github Workflows to Teach Test-driven Development
+文章开发了 Prof. CI，一种进行在线练习的新方法。对MOOC的扩展性具有一定意义，在线编程课程的结构性和自由度中需要权衡，比如说用浏览器进行编程，学生对于配置文件位置、如何进行测试等问题都不清楚。Prof. CI使用 CI 服务和 Github 工作流来教授test-driven development (TDD) practices. 文章使用一个项目有 30 名本科生学习 Ruby on Rails Web 开发框架，来进行评估。
