@@ -49,6 +49,8 @@ targets the automatic repository classification problem as keyword-driven hierar
 ## Lingfeng Bao, Xin Xia, David Lo and Gail C. Murphy. A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects. IEEE Transactions on Software Engineering, 2021, 47(6):1277-1298. 
 effectively predict newcomers in OSS projects to be LTCs based on their activity data that is collected from Github
 长期贡献者 (LTC) 的持续贡献是支持开源软件 (OSS) 的关键因素项目要成功和生存，研究有助于开源项目留住新人。GITHUB因为它有大量的 OSS 项目和数百万的贡献者，这使得研究从新手到 LTC 的过渡成为可能。如果ta在项目中的第一次和最后一次提交之间的时间间隔大于某个时间 T，我们将开发人员确定为项目的 LTC。在实验中，我们对时间间隔使用三种不同的设置：1、2 和 3 年。开发人员在GitHub上的活动提取了五个维度的特征，开发人员配置文件、repo配置文件, 开发人员每个月的活动、repo每个月活动、协作者网络。然后用了几个分类器。
+## Understanding the Working Time of Developers in IT Companies in China and the United States
+文章分析了中国和美国软件开发工程师的工作时间的相似和差异。使用数据驱动的机器学习方法，确定了Github上86家IT公司的提交活动中的三种时间模式。
 # Github CI
 ## Golzadeh M, Decan A, Mens T. On the rise and fall of CI services in GitHub[C]//2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER). IEEE, 2022: 662-672.
 定量研究了七个流行的CI（Travis GHA CircleCI AppVeyor Azure GitLabCI Jenkins）的演变，Travis CI使用量显著下降，可能是由于策略更改和迁移到了GitHub Actions。2019 年 11 月公开发布了Github Actions（GHA）。数据集收集通过可重用软件包的注册表来找到大型的项目（那研究的语言主要是集中在JS吗？改进的话可以看一下不同语言的），然后过滤留下在github有repo的，再进行一些过滤，最终留下的克隆下来。分析了不同CI工具的占比数量等趋势，还研究了同一个repo使用CI工具的migration。最后用RDD（Regression Discontinuity Design）模型分析了GHA出现这个事件对别的CI工具的影响。
