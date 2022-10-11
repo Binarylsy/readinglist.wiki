@@ -51,7 +51,7 @@ effectively predict newcomers in OSS projects to be LTCs based on their activity
 长期贡献者 (LTC) 的持续贡献是支持开源软件 (OSS) 的关键因素项目要成功和生存，研究有助于开源项目留住新人。GITHUB因为它有大量的 OSS 项目和数百万的贡献者，这使得研究从新手到 LTC 的过渡成为可能。如果ta在项目中的第一次和最后一次提交之间的时间间隔大于某个时间 T，我们将开发人员确定为项目的 LTC。在实验中，我们对时间间隔使用三种不同的设置：1、2 和 3 年。开发人员在GitHub上的活动提取了五个维度的特征，开发人员配置文件、repo配置文件, 开发人员每个月的活动、repo每个月活动、协作者网络。然后用了几个分类器。
 ## Understanding the Working Time of Developers in IT Companies in China and the United States
 文章分析了中国和美国软件开发工程师的工作时间的相似和差异。使用数据驱动的机器学习方法，确定了Github上86家IT公司的提交活动中的三种时间模式。
-##M. Allamanis and C. Sutton. Mining source code repositories at massive scale using language modeling. In MSR, pages 207–216. IEEE, 2013.
+## M. Allamanis and C. Sutton. Mining source code repositories at massive scale using language modeling. In MSR, pages 207–216. IEEE, 2013.
 基于 3.52 亿行 Java 构建了第一个 giga-token 源代码概率语言模型。解决的是代码建议问题。文章构建了一个新的metric：data-driven complexity metrics。文章用了Github里14,807个java repo。两个新的 metric：n-gram log probability (NGLP)、identifier information metric (IIM)衡量源文件的域特定程度。dataset：Top Projects by Number of **Forks** in Corpus。用GitHub repo进行NLP语料库训练，这篇文我主要是想看一下dataset收集部分，NLP部分不了解没看懂。
 # Github CI
 ## Golzadeh M, Decan A, Mens T. On the rise and fall of CI services in GitHub[C]//2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER). IEEE, 2022: 662-672.
